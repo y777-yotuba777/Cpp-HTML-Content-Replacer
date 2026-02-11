@@ -13,7 +13,7 @@ A fast, simple C++ tool to replace content between markers in HTML files using t
 
 ## Usage
 
-```text
+```bash
 ./Cpp-HTML-Content-Replacer [options]
 ```
 
@@ -50,9 +50,9 @@ The following markers are supported:
 
 ## Building and customming
 
-Building example (using clang-cl with Windows):
+Building example:
 
-```text
+```powershell
 clang-cl ^
     /O2 /Ob3 /Gy /Gw ^
     /arch:AVX2 ^
@@ -62,6 +62,13 @@ clang-cl ^
     /link /OPT:REF /OPT:ICF ^
     replacer.cpp ^
     /Fe:replacer.exe
+```
+
+```bash
+clang++ -O3 -march=native -DNDEBUG \
+    -std=c++17 -fPIC -flto \
+    replacer.cpp /
+    -o replacer
 ```
 
 Customming:

@@ -22,7 +22,7 @@ using std::string_view;
 
 //===================================//
 //=    Cpp-HTML-Content-Replacer    =//
-//=                 Version: 0.2.0  =//
+//=                 Version: 0.2.1  =//
 //=                                 =//
 //=  Coding assisted by             =//
 //=     Qwen, Copilot, ClangFormat  =//
@@ -201,7 +201,7 @@ int main(int argc, char* argv[]) {
     // Marker defining
     const std::map<string, std::pair<string, string>> MARKERS = {
         { "head", { "<!-- BEGIN HEAD MARKER -->", "<!-- END HEAD MARKER -->" } },
-        { "header", { "<!-- BEGIN TEMPLATE MARKER -->", "<!-- END TEMPLATE MARKER -->" } },
+        { "header", { "<!-- BEGIN HEADER MARKER -->", "<!-- END HEADER MARKER -->" } },
         { "navmenu", { "<!-- BEGIN NAVMENU MARKER -->", "<!-- END NAVMENU MARKER -->" } },
         { "footer", { "<!-- BEGIN FOOTER MARKER -->", "<!-- END FOOTER MARKER -->" } }
     };

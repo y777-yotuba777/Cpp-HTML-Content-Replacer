@@ -14,7 +14,7 @@ C++で作られた、高速、シンプルなHTMLマーカー置換ツールで�
 
 ## 使い方
 
-```text
+```bash
 ./Cpp-HTML-Content-Replacer [options]
 ```
 
@@ -49,9 +49,9 @@ C++で作られた、高速、シンプルなHTMLマーカー置換ツールで�
 
 ## ビルド・カスタマイズ
 
-Windowsでclang-clを使ったビルド例：
+ビルド例：
 
-```text
+```powershell
 clang-cl ^
     /O2 /Ob3 /Gy /Gw ^
     /arch:AVX2 ^
@@ -61,6 +61,13 @@ clang-cl ^
     /link /OPT:REF /OPT:ICF ^
     replacer.cpp ^
     /Fe:replacer.exe
+```
+
+```bash
+clang++ -O3 -march=native -DNDEBUG \
+    -std=c++17 -fPIC -flto \
+    replacer.cpp /
+    -o replacer
 ```
 
 カスタマイズ：
